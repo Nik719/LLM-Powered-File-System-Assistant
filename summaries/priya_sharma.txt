@@ -1,0 +1,20 @@
+Name: Priya Sharma
+Role: Data Scientist
+Contact: priya.sharma@example.com | +91 99100 44556 | Gurugram, India
+
+Professional Summary:
+Data scientist with 5 years of experience in predictive modeling, NLP and experimentation for e-commerce and fintech products.
+
+Skills:
+Python, Pandas, scikit-learn, TensorFlow, PyTorch, SQL, NLP, A/B Testing, Tableau, Statistics, Machine Learning
+
+Work Experience:
+- Data Scientist, Finvista Analytics (2022 - Present): Built a credit risk model that reduced default rate by 12%; Deployed NLP ticket classifier with 91% accuracy.
+- Junior Data Analyst, ShopKart (2019 - 2022): Ran 30+ A/B tests on checkout flow; Created Tableau dashboards for the marketing team.
+
+Education:
+- M.Sc, Statistics, University of Delhi (2019)
+- B.Sc, Mathematics, Miranda House (2017)
+
+Certifications:
+- TensorFlow Developer Certificate
